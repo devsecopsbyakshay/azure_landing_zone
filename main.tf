@@ -8,3 +8,8 @@ resource "azurerm_resource_group" "RGSS" {
     Location = "Central India"
 }
 
+resource "azurerm_resource_group" "RGSS" {
+    name = "Rahul-RGS"
+    Location = "Central India"
+}
+
